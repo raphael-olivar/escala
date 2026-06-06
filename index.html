@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ministério de Música IBE | Escala Instrumental Fixa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+    --secondary:#10b981;
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --text:#0f172a;
+    --muted:#64748b;
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+}
+
+.hero{
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:2.2rem;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.hero p{
+    opacity:.9;
+    max-width:700px;
+    margin:auto;
+}
+
+.actions{
+    margin-top:24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 18px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:white;
+    color:var(--primary);
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+}
+
+.btn-secondary{
+    background:var(--secondary);
+    color:white;
+}
+
+.btn-secondary:hover{
+    transform:translateY(-2px);
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:24px;
+}
+
+.card{
+    background:var(--card);
+    border-radius:20px;
+    padding:24px;
+    box-shadow:var(--shadow);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:var(--primary);
+    margin-bottom:16px;
+}
+
+.instrumento{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.instrumento:last-child{
+    border-bottom:none;
+}
+
+.label{
+    color:var(--muted);
+}
+
+.nome{
+    font-weight:600;
+}
+
+.calendar-btn{
+    display:block;
+    margin-top:20px;
+    text-align:center;
+    background:var(--primary);
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.calendar-btn:hover{
+    background:var(--primary-dark);
+}
+
+footer{
+    text-align:center;
+    padding:40px 20px;
+    color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>Ministério de Música IBE | Escala Instrumental Fixa</h1>
+
+    <p>
+        Escala mensal do instrumental organizada para manter equilíbrio,
+        excelência técnica e previsibilidade entre as equipes.
+    </p>
+
+    <div class="actions">
+
+        <a class="btn btn-primary"
+           href="https://wa.me/5584981084296"
+           target="_blank">
+            Falar com Raphael Olivar
+        </a>
+
+        <a class="btn btn-secondary"
+           href="https://drive.google.com/drive/folders/1xlLvSLilOuFtQoAJUbXVyeQcjfoaMCPs?usp=sharing"
+           target="_blank">
+            Kit de Estudos do Repertório
+        </a>
+
+    </div>
+</section>
+
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>1º Domingo</h2>
+
+            <div class="instrumento">
+                <span class="label">Bateria</span>
+                <span class="nome">Raphael</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Baixo</span>
+                <span class="nome">Joab</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Guitarra</span>
+                <span class="nome">Matheus</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Teclado</span>
+                <span class="nome">Felipe</span>
+            </div>
+
+            <a class="calendar-btn"
+               target="_blank"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Escala+Instrumental+-+1º+Domingo">
+               Adicionar ao Google Agenda
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>2º Domingo</h2>
+
+            <div class="instrumento">
+                <span class="label">Bateria</span>
+                <span class="nome">Filho</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Baixo</span>
+                <span class="nome">Joab</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Guitarra</span>
+                <span class="nome">Anderson</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Teclado</span>
+                <span class="nome">Rogério</span>
+            </div>
+
+            <a class="calendar-btn"
+               target="_blank"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Escala+Instrumental+-+2º+Domingo">
+               Adicionar ao Google Agenda
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>3º Domingo</h2>
+
+            <div class="instrumento">
+                <span class="label">Bateria</span>
+                <span class="nome">Raphael</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Baixo</span>
+                <span class="nome">Genildo</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Guitarra</span>
+                <span class="nome">João Gabriel</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Teclado</span>
+                <span class="nome">Fernando</span>
+            </div>
+
+            <a class="calendar-btn"
+               target="_blank"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Escala+Instrumental+-+3º+Domingo">
+               Adicionar ao Google Agenda
+            </a>
+        </div>
+
+        <div class="card">
+            <h2>4º Domingo</h2>
+
+            <div class="instrumento">
+                <span class="label">Bateria</span>
+                <span class="nome">Joatã</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Baixo</span>
+                <span class="nome">Rodolfo</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Guitarra</span>
+                <span class="nome">Matheus</span>
+            </div>
+
+            <div class="instrumento">
+                <span class="label">Teclado</span>
+                <span class="nome">Rogério ou Fernando</span>
+            </div>
+
+            <a class="calendar-btn"
+               target="_blank"
+               href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Escala+Instrumental+-+4º+Domingo">
+               Adicionar ao Google Agenda
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    Ministério de Música IBE • Escala Instrumental Fixa
+</footer>
+
+</body>
+</html>
